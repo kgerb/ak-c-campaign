@@ -74,13 +74,13 @@
           3
         ],
         "droppedByChannel": 9823632,
-        "treeValues": "/mnt/data/kg281/ak-c/data/interim/c3/calibration/tree_web_values.json",
+        "treeValues": "/mnt/data/kg281/ak-c/data/interim/c3/calibration-20261102/tree_web_values.json",
         "treeValueKey": "chlorophyllMgM2",
-        "treesWithRatio": 98,
+        "treesWithRatio": 94,
         "treeRatioPercentiles5_50_95": [
-          211.55,
-          263.0,
-          341.29999999999995
+          236.65,
+          285.5,
+          337.7
         ],
         "treeInstance": "PredInstance_FM",
         "minRangeM": 22.0,
@@ -95,12 +95,12 @@
     },
     "attributeDisplayRanges": {
       "tree_chl": [
-        217.0,
-        343.0
+        241.0,
+        377.0
       ],
       "tree_ratio": [
-        2.6012,
-        4.207
+        2.2049,
+        3.9403
       ],
       "tree_color": [
         0.0,
@@ -209,29 +209,29 @@
   },
   "c3-wiese-reflectance-day-2": {
     "bounds": [
-      7.871183892536142,
-      48.095461813458364,
-      7.8728609173977615,
-      48.09647141386913
+      7.87104947045882,
+      48.09536137901015,
+      7.87292752617458,
+      48.09648847221929
     ],
     "pointCloudAlignment": {
       "method": "source-coordinate-restoration-gcg2016",
       "processedOffset": [
-        415953.056,
-        5327526.717,
-        262.729
+        415943.072,
+        5327515.697,
+        262.625
       ],
       "origin": [
-        415953.056,
-        5327526.717,
-        213.3673819580078
+        415943.072,
+        5327515.697,
+        213.26342010498047
       ],
       "heightRange": [
-        213.3669451906204,
-        235.02794519062041
+        213.2629984757632,
+        235.0156984757632
       ],
-      "geoidCorrectionM": 49.36161804199219,
-      "maximumGeoidApproximationM": 0.00287628173828125,
+      "geoidCorrectionM": 49.36157989501953,
+      "maximumGeoidApproximationM": 0.003231048583984375,
       "sourceTranslation": [
         0.0,
         0.0,
@@ -239,32 +239,27 @@
       ],
       "coordinateCaveat": "Original metric coordinates restored; GCG2016 height correction applied. Source CRS/datum inferred, not declared. Reference DTM is from 2017; not survey-certified registration.",
       "sourceMatch": {
-        "matchingAttributes": [
-          "gps_time",
-          "channel_id",
-          "echo_id"
-        ],
-        "matches": 457,
-        "maximumResidualM": 0.0001414212361011044
+        "declaredCrs": "ETRS89 / UTM zone 32N + Ellipsoid (metre)",
+        "groundCandidates": "transferred from wiese"
       },
       "validation": {
-        "sampledPoints": 92074,
-        "groundCandidates": 84072,
-        "outliersOutside2m": 1,
-        "occupied2mCellsWith5Points": 1586,
-        "medianCellResidualM": 0.21404509906768965,
-        "p95AbsoluteCellResidualM": 0.5369485475540188
+        "sampledPoints": 100051,
+        "groundCandidates": 84027,
+        "outliersOutside2m": 103,
+        "occupied2mCellsWith5Points": 2064,
+        "medianCellResidualM": 0.20305003215969464,
+        "p95AbsoluteCellResidualM": 0.5273394816225659
       },
-      "metadataSha256": "515382062ef77e8880c9181a4fc0f8c00df43ca2fe9ec7f9dd91bbb3afb4bd5f",
+      "metadataSha256": "926c28aeffd673eb1cb2468fe6c25cad1c5d73b1ed989a48fc0a29dd45367bb4",
       "geoidSource": "https://cdn.proj.org/de_bkg_gcg2016.tif",
       "geoidSha256": "598f18324dea7f8e72421d18add7ac6228259adf91eeb335cc9c27d98484f7ac",
       "geoidAttribution": "Derived from work by BKG. CC-BY-4.0.",
       "webDerivative": {
-        "source": "wiese-reflectance-20261015",
+        "source": "wiese-reflectance-20261102",
         "sourceTranslation": [
-          -9.999994654208422e-05,
           0.0,
-          -9.999999997489795e-05
+          0.0,
+          0.0
         ],
         "cleaning": {
           "segmentSeconds": 25,
@@ -275,37 +270,43 @@
         },
         "points": 9000000,
         "seed": 20261015,
-        "droppedPanelPoints": 11386,
+        "trimClimb": null,
+        "droppedClimbDescent": 0,
+        "droppedPanelPoints": 13337,
         "isolation": [
           1.0,
           4.0
         ],
-        "droppedIsolated": 478,
+        "droppedIsolated": 611,
         "excludedChannels": [
           3
         ],
-        "droppedByChannel": 0,
+        "droppedByChannel": 114834,
         "recalibrated": {
-          "gains": {
-            "ch0_low": 0.8883,
-            "ch0_high": 0.8392,
-            "ch2_low": 0.9817,
-            "ch2_high": 0.9863
+          "terms": {
+            "ch0_low": 0.8998,
+            "ch0_high": 0.8838,
+            "ch2_low": -291.5499,
+            "ch2_high": -339.3039
           },
-          "curve": "LeafH2O ADR 0019 shared median shape"
+          "panels": "meadow",
+          "curve": "LeafH2O ADR 0020 final curves"
         },
         "minRangeM": 16.0,
-        "droppedNearScanner": 752,
-        "decodedPoints": 17253837,
-        "droppedSegments": [],
-        "droppedBySegment": 0,
-        "keptAfterCleaning": 17241221
+        "droppedNearScanner": 14511,
+        "decodedPoints": 19187270,
+        "droppedSegments": [
+          0,
+          22
+        ],
+        "droppedBySegment": 25,
+        "keptAfterCleaning": 19039298
       }
     },
     "attributeDisplayRanges": {
       "Reflectance": [
-        5.84,
-        52.58
+        2.6,
+        51.83
       ]
     }
   }
