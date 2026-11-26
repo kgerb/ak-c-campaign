@@ -66,7 +66,7 @@
   <div class="wrap">
     <div class="bar">
       <h1>AK C campaign data: details for publishing</h1>
-      <label class="who">Your name <input id="who" type="text" placeholder="e.g. Jana Seiler" autocomplete="name"></label>
+      <label class="who">Your name <input id="who" type="text" placeholder="e.g. Jana Seiler" autocomplete="off" data-lpignore="true" data-1p-ignore="true"></label>
       <span id="status" class="status">Loading…</span>
     </div>
     <nav id="tabs" role="tablist"></nav>
@@ -192,7 +192,7 @@
   }
 
   function textBox(tab, row, col, value, opts = {}) {
-    const t = h("textarea", { rows: opts.rows || 1, class: opts.gap && isGap(value) ? "gap" : null, "aria-label": opts.label || "" });
+    const t = h("textarea", { autocomplete: "off", "data-lpignore": "true", "data-1p-ignore": "true", spellcheck: "true", rows: opts.rows || 1, class: opts.gap && isGap(value) ? "gap" : null, "aria-label": opts.label || "" });
     t.value = value == null ? "" : String(value);
     t.dataset.old = t.value;
     t.addEventListener("input", () => { grow(t); if (opts.gap) t.classList.toggle("gap", isGap(t.value)); queue(tab, row, col, t.value, t); });
@@ -219,7 +219,7 @@
     const tab = current;
     let input;
     if (/^Licence/.test(label)) input = selectBox(tab, r.row, 2, value, LIC);
-    else if (label === "Publish this dataset?") input = selectBox(tab, r.row, 2, value, PUB);
+    else if (/^Publish/.test(label)) input = selectBox(tab, r.row, 2, value, PUB);
     else input = textBox(tab, r.row, 2, value, { gap: true, label, rows: String(value).length > 120 ? 3 : 1 });
     if (r.kind === "question" && input.tagName === "TEXTAREA") input.placeholder = "Your answer";
     const com = textBox(tab, r.row, 4, comment, { label: "Comment on " + label });
