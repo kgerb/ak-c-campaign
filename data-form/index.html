@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>AK C data publication form</title>
+<style>
+  :root {
+    --bg:#f6f5f1; --fg:#1d2433; --muted:#5d6576; --accent:#1f3864; --accent-fg:#fff;
+    --card:#fff; --line:#dcdfe6; --gap:#fff4cf; --gap-line:#e6c96a; --ok:#1d7a46; --err:#b3261e; --chip:#e8ecf4;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#13161b; --fg:#e6e8ec; --muted:#9aa2b1; --accent:#9db8ee; --accent-fg:#10131a;
+      --card:#1b1f26; --line:#2d333d; --gap:#3a3216; --gap-line:#8a7531; --ok:#5cc38a; --err:#ff8a80; --chip:#262c36; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  header.top { position:sticky; top:0; z-index:5; background:var(--bg); border-bottom:1px solid var(--line); }
+  .wrap { max-width:980px; margin:0 auto; padding:0 16px; }
+  .bar { display:flex; flex-wrap:wrap; gap:8px 16px; align-items:center; padding:12px 0 8px; }
+  h1 { font-size:1.2rem; margin:0; flex:1 1 auto; }
+  .who { display:flex; gap:6px; align-items:center; font-size:.9rem; }
+  .who input { width:12em; }
+  .status { font-size:.85rem; color:var(--muted); min-width:9em; text-align:right; }
+  .status.err { color:var(--err); } .status.ok { color:var(--ok); }
+  nav { display:flex; gap:4px; overflow-x:auto; padding-bottom:8px; }
+  nav button { border:1px solid var(--line); background:var(--card); color:var(--fg); padding:6px 12px; border-radius:16px; cursor:pointer; white-space:nowrap; font:inherit; }
+  nav button[aria-selected="true"] { background:var(--accent); color:var(--accent-fg); border-color:var(--accent); }
+  nav .count { font-size:.75rem; opacity:.75; margin-left:4px; }
+  .intro { color:var(--muted); margin:16px 0; max-width:75ch; }
+  .intro b { color:var(--fg); }
+  section.card { background:var(--card); border:1px solid var(--line); border-radius:10px; margin:0 0 16px; padding:4px 16px 8px; }
+  section.card h2 { font-size:1rem; margin:12px 0 4px; }
+  .row { display:grid; grid-template-columns: 1fr auto; gap:4px 12px; padding:10px 0; border-top:1px solid var(--line); }
+  .row:first-of-type { border-top:0; }
+  .lab { font-weight:600; font-size:.92rem; }
+  .q .lab { font-weight:600; }
+  .src { font-size:.78rem; color:var(--muted); }
+  .okbox { grid-row: 1 / span 2; grid-column:2; display:flex; flex-direction:column; align-items:center; font-size:.75rem; color:var(--muted); padding-top:2px; }
+  .okbox input { width:20px; height:20px; }
+  .fields { grid-column:1; display:flex; flex-direction:column; gap:4px; }
+  textarea, input[type=text] { width:100%; font:inherit; color:var(--fg); background:var(--card); border:1px solid var(--line); border-radius:6px; padding:6px 8px; }
+  textarea { resize:vertical; min-height:2.3em; overflow:hidden; }
+  textarea.gap { background:var(--gap); border-color:var(--gap-line); }
+  textarea:focus, input:focus { outline:2px solid var(--accent); outline-offset:0; }
+  .comment { font-size:.85rem; }
+  .saving { box-shadow: 0 0 0 2px var(--accent) inset; }
+  .saved { box-shadow: 0 0 0 2px var(--ok) inset; transition: box-shadow 1.2s; }
+  .conflict { border:1px solid var(--err); border-radius:6px; padding:6px 8px; font-size:.85rem; }
+  .conflict button { margin:4px 6px 0 0; }
+  .teams { display:flex; flex-wrap:wrap; gap:8px; }
+  .teams label { background:var(--chip); border-radius:14px; padding:4px 10px; display:flex; gap:6px; align-items:center; font-size:.9rem; }
+  .teams .na { opacity:.45; }
+  .meta { font-size:.85rem; color:var(--muted); margin:2px 0 6px; }
+  .block { margin:6px 0; }
+  .block > span { display:block; font-size:.8rem; color:var(--muted); margin-bottom:2px; }
+  button.small { font:inherit; font-size:.85rem; padding:4px 10px; border-radius:6px; border:1px solid var(--line); background:var(--card); color:var(--fg); cursor:pointer; }
+  .notice { background:var(--gap); border:1px solid var(--gap-line); border-radius:8px; padding:10px 12px; margin:16px 0; }
+  footer { color:var(--muted); font-size:.82rem; margin:24px 0 40px; }
+  select { font:inherit; color:var(--fg); background:var(--card); border:1px solid var(--line); border-radius:6px; padding:6px 8px; }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="bar">
+      <h1>AK C campaign data: details for publishing</h1>
+      <label class="who">Your name <input id="who" type="text" placeholder="e.g. Jana Seiler" autocomplete="name"></label>
+      <span id="status" class="status">Loading…</span>
+    </div>
+    <nav id="tabs" role="tablist"></nav>
+  </div>
+</header>
+<main class="wrap">
+  <div id="msg"></div>
+  <p class="intro" id="intro"></p>
+  <div id="view"></div>
+  <footer>
+    Everything you change here is saved straight into the shared sheet, with your name in its change log.
+    Nothing is published until every team has approved.
+    <span id="sheetlink"></span>
+  </footer>
+</main>
+<script>
+(function () {
+  // Set API_URL to the Apps Script web app URL (…/exec) after deploying Code.gs.
+  const API_URL = "";
+  const SHEET_URL = "https://docs.google.com/spreadsheets/d/18syMAT7WAcicHyF5QwThHgheDtE6ImCd9-lsAninuqI/edit?usp=sharing";
+  const api = new URLSearchParams(location.search).get("api") || API_URL;
+  const TABS = ["C1", "C2", "C3", "C4", "C5", "Fused"];
+  const TEAMS = ["C1", "C2", "C3", "C4", "C5"];
+  const LIC = ["CC BY 4.0", "CC BY-SA 4.0", "CC0 1.0", "Other (explain in comment)"];
+  const PUB = ["Yes", "No", "Only some files (see comment)", "Not sure"];
+
+  const $ = (s, el = document) => el.querySelector(s);
+  const h = (tag, attrs = {}, ...kids) => {
+    const el = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs)) {
+      if (v == null || v === false) continue;
+      if (k === "class") el.className = v;
+      else if (k.startsWith("on")) el.addEventListener(k.slice(2), v);
+      else if (k === "checked" || k === "value") el[k] = v;
+      else el.setAttribute(k, v === true ? "" : v);
+    }
+    for (const kid of kids.flat()) if (kid != null && kid !== false) el.append(kid);
+    return el;
+  };
+  const store = {
+    get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+    set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  };
+
+  let data = null;
+  let current = TABS.includes(location.hash.slice(1)) ? location.hash.slice(1) : (store.get("akc-tab") || "C1");
+  const pending = new Map();   // key -> {tab,row,col,old,value,el}
+  let timer = null;
+
+  $("#sheetlink").append(" ", h("a", { href: SHEET_URL, target: "_blank", rel: "noopener" }, "Open the sheet itself"), ".");
+  const who = $("#who");
+  who.value = store.get("akc-who") || "";
+  who.addEventListener("change", () => { store.set("akc-who", who.value.trim()); flush(); });
+
+  function setStatus(text, cls) { const s = $("#status"); s.textContent = text; s.className = "status" + (cls ? " " + cls : ""); }
+  function isGap(v) { return v === "" || v == null || /\[/.test(String(v)); }
+  function grow(t) { t.style.height = "auto"; t.style.height = (t.scrollHeight + 2) + "px"; }
+
+  async function load(quiet) {
+    if (!api) {
+      $("#msg").replaceChildren(h("div", { class: "notice" },
+        "This form is not connected to the sheet yet. Until then, please fill in the ",
+        h("a", { href: SHEET_URL, target: "_blank", rel: "noopener" }, "sheet directly"), "."));
+      setStatus("Not connected", "err");
+      return;
+    }
+    if (!quiet) setStatus("Loading…");
+    try {
+      const r = await fetch(api, { cache: "no-store" });
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      data = await r.json();
+      render();
+      setStatus("Up to date", "ok");
+    } catch (e) {
+      setStatus("Could not load", "err");
+      $("#msg").replaceChildren(h("div", { class: "notice" },
+        "The form could not reach the sheet (" + e.message + "). You can fill in the ",
+        h("a", { href: SHEET_URL, target: "_blank", rel: "noopener" }, "sheet directly"), " instead."));
+    }
+  }
+
+  function counts(tab) {
+    const t = data && data.tabs[tab];
+    if (!t) return "";
+    if (tab === "Fused") return "";
+    const f = t.rows.filter(r => r.kind !== "section");
+    return f.filter(r => r.cells[4] === true).length + "/" + f.length;
+  }
+
+  function renderTabs() {
+    const nav = $("#tabs");
+    nav.replaceChildren(...TABS.map(t => h("button", {
+      role: "tab", "aria-selected": String(t === current),
+      onclick: () => { current = t; store.set("akc-tab", t); history.replaceState(null, "", "#" + t); render(); window.scrollTo(0, 0); }
+    }, t, counts(t) ? h("span", { class: "count" }, counts(t) + " OK") : null)));
+  }
+
+  function render() {
+    renderTabs();
+    const t = data.tabs[current];
+    $("#msg").replaceChildren();
+    if (!t) { $("#view").replaceChildren(h("p", {}, "Tab not found.")); return; }
+    if (current === "Fused") {
+      $("#intro").replaceChildren("Products that geosense made from several teams' data. Read the description, answer the question, and tick your team if you agree that we publish it.");
+      $("#view").replaceChildren(...t.rows.map(renderProduct));
+    } else {
+      $("#intro").replaceChildren(h("b", {}, t.title.replace(": details for publishing your data", "")), ". ",
+        "Check each value and correct it directly. Yellow boxes are empty or still contain a gap in [brackets]. Tick OK when a row is correct. Changes save automatically.");
+      const cards = [];
+      let card = null;
+      for (const r of t.rows) {
+        if (r.kind === "section") {
+          card = h("section", { class: "card" }, h("h2", {}, r.cells[0]));
+          cards.push(card);
+        } else {
+          if (!card) { card = h("section", { class: "card" }); cards.push(card); }
+          card.append(renderField(r));
+        }
+      }
+      $("#view").replaceChildren(...cards);
+    }
+    document.querySelectorAll("textarea").forEach(grow);
+  }
+
+  function textBox(tab, row, col, value, opts = {}) {
+    const t = h("textarea", { rows: opts.rows || 1, class: opts.gap && isGap(value) ? "gap" : null, "aria-label": opts.label || "" });
+    t.value = value == null ? "" : String(value);
+    t.dataset.old = t.value;
+    t.addEventListener("input", () => { grow(t); if (opts.gap) t.classList.toggle("gap", isGap(t.value)); queue(tab, row, col, t.value, t); });
+    t.addEventListener("blur", flush);
+    return t;
+  }
+  function selectBox(tab, row, col, value, options) {
+    const list = options.includes(value) || value === "" ? options : [value, ...options];
+    const s = h("select", {}, ...list.map(o => h("option", { value: o }, o)));
+    s.value = value;
+    s.dataset.old = value;
+    s.addEventListener("change", () => { queue(tab, row, col, s.value, s); flush(); });
+    return s;
+  }
+  function checkBox(tab, row, col, value, label) {
+    const c = h("input", { type: "checkbox", checked: value === true, "aria-label": label });
+    c.dataset.old = String(value === true);
+    c.addEventListener("change", () => { queue(tab, row, col, c.checked, c); flush(); });
+    return c;
+  }
+
+  function renderField(r) {
+    const [label, value, src, comment, ok] = r.cells;
+    const tab = current;
+    let input;
+    if (/^Licence/.test(label)) input = selectBox(tab, r.row, 2, value, LIC);
+    else if (label === "Publish this dataset?") input = selectBox(tab, r.row, 2, value, PUB);
+    else input = textBox(tab, r.row, 2, value, { gap: true, label, rows: String(value).length > 120 ? 3 : 1 });
+    if (r.kind === "question" && input.tagName === "TEXTAREA") input.placeholder = "Your answer";
+    const com = textBox(tab, r.row, 4, comment, { label: "Comment on " + label });
+    com.placeholder = "Comment (optional)";
+    com.classList.add("comment");
+    return h("div", { class: "row" + (r.kind === "question" ? " q" : "") },
+      h("div", { class: "fields" },
+        h("div", { class: "lab" }, label),
+        input,
+        src ? h("div", { class: "src" }, "Prefill source: " + src) : null,
+        com),
+      h("label", { class: "okbox" }, checkBox(tab, r.row, 5, ok, "OK: " + label), "OK"));
+  }
+
+  function renderProduct(r) {
+    const c = r.cells;
+    const made = String(c[2]).split(/,\s*/);
+    return h("section", { class: "card" },
+      h("h2", {}, c[0]),
+      h("div", { class: "meta" }, "Made from data of " + c[2]),
+      h("div", { class: "block" }, h("span", {}, "Description (edit if something is wrong)"), textBox("Fused", r.row, 2, c[1], { rows: 4, label: "Description" })),
+      h("div", { class: "block" }, h("span", {}, "Question for the teams"), h("div", {}, c[3])),
+      h("div", { class: "block" }, h("span", {}, "Your answer"), textBox("Fused", r.row, 5, c[4], { gap: true, label: "Answer" })),
+      h("div", { class: "block" }, h("span", {}, "Your team agrees to publish"),
+        h("div", { class: "teams" }, ...TEAMS.map((tm, i) => made.includes(tm) && typeof c[5 + i] === "boolean"
+          ? h("label", {}, checkBox("Fused", r.row, 6 + i, c[5 + i], tm + " agrees: " + c[0]), tm)
+          : h("label", { class: "na", title: "Not made from " + tm + " data" }, tm, " –")))),
+      h("div", { class: "block" }, h("span", {}, "Co-authors from your team (name; ORCID)"), textBox("Fused", r.row, 11, c[10], { label: "Co-authors" })),
+      h("div", { class: "block" }, h("span", {}, "Comment"), textBox("Fused", r.row, 12, c[11], { label: "Comment" })));
+  }
+
+  function queue(tab, row, col, value, el) {
+    pending.set(tab + "|" + row + "|" + col, { tab, row, col, value, el });
+    setStatus("Unsaved changes");
+    clearTimeout(timer);
+    timer = setTimeout(flush, 1500);
+  }
+
+  async function flush(force) {
+    clearTimeout(timer);
+    if (!pending.size) return;
+    const name = who.value.trim();
+    if (!name) { setStatus("Enter your name to save", "err"); who.focus(); return; }
+    const items = [...pending.values()];
+    pending.clear();
+    const changes = items.map(p => ({ tab: p.tab, row: p.row, col: p.col, value: p.value,
+      old: p.el.type === "checkbox" ? p.el.dataset.old === "true" : p.el.dataset.old, force: force === true }));
+    items.forEach(p => p.el.classList.add("saving"));
+    setStatus("Saving…");
+    try {
+      const r = await fetch(api, { method: "POST", body: JSON.stringify({ who: name, changes }) });
+      const res = await r.json();
+      (res.results || []).forEach((x, i) => {
+        const p = items[i];
+        p.el.classList.remove("saving");
+        if (x.ok) {
+          p.el.dataset.old = String(x.value);
+          updateLocal(p.tab, p.row, p.col, x.value);
+          p.el.classList.add("saved");
+          setTimeout(() => p.el.classList.remove("saved"), 1500);
+        } else if (x.conflict) {
+          showConflict(p, x.current);
+        } else {
+          p.el.classList.add("gap");
+          setStatus(x.error || "Not saved", "err");
+        }
+      });
+      if (!res.results && res.error) throw new Error(res.error);
+      if (res.ok) { setStatus("Saved " + new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }), "ok"); renderTabs(); }
+    } catch (e) {
+      items.forEach(p => { p.el.classList.remove("saving"); pending.set(p.tab + "|" + p.row + "|" + p.col, p); });
+      setStatus("Not saved: " + e.message + ". Retrying…", "err");
+      timer = setTimeout(flush, 8000);
+    }
+  }
+
+  function updateLocal(tab, row, col, value) {
+    const r = data.tabs[tab].rows.find(x => x.row === row);
+    if (r) r.cells[col - 1] = value;
+  }
+
+  function showConflict(p, theirs) {
+    const box = h("div", { class: "conflict" },
+      "Someone else changed this meanwhile. Their version: ",
+      h("i", {}, String(theirs) || "(empty)"),
+      h("div", {},
+        h("button", { class: "small", onclick: () => {
+          if (p.el.type === "checkbox") p.el.checked = theirs === true; else p.el.value = theirs;
+          p.el.dataset.old = String(theirs); updateLocal(p.tab, p.row, p.col, theirs); box.remove();
+        } }, "Use theirs"),
+        h("button", { class: "small", onclick: () => {
+          p.el.dataset.old = String(theirs); box.remove();
+          pending.set(p.tab + "|" + p.row + "|" + p.col, p); flush(true);
+        } }, "Keep mine")));
+    p.el.after(box);
+    setStatus("Check the highlighted field", "err");
+  }
+
+  window.addEventListener("beforeunload", e => { if (pending.size) { flush(); e.preventDefault(); e.returnValue = ""; } });
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible" && data && !pending.size && !document.activeElement.matches("textarea,input,select")) load(true); });
+  load();
+})();
+</script>
+</body>
+</html>
