@@ -1,0 +1,638 @@
+[
+  {
+    "id": "c2-orthophoto-day-1-delivered",
+    "title": "Orthophoto · Day 1",
+    "projectId": "C2",
+    "kind": "raster",
+    "days": [
+      "day-1"
+    ],
+    "origin": "delivered",
+    "rasterGrid": {
+      "crs": "EPSG:32632",
+      "width": 1776,
+      "height": 2141,
+      "transform": [
+        0.06859213411741809,
+        0.0,
+        415971.66324301856,
+        0.0,
+        -0.06859213584361512,
+        5327695.358378485
+      ]
+    },
+    "bounds": [
+      7.8714222995947285,
+      48.09566024826737,
+      7.873086991791802,
+      48.096997313414086
+    ],
+    "defaultVisible": false,
+    "color": "#d4e2d8",
+    "defaultOpacity": 0.9,
+    "dataUrl": "/local-data/c2/day-1/orthophoto.png",
+    "description": "C2's 27 April day mosaic as delivered: GNSS-only ODM processing, placed with its own georeferencing (about 1 m from the C1 RGB). Compare with the co-registered copy under A.",
+    "acquisitionLabel": "Placement as delivered"
+  },
+  {
+    "id": "c2-temperature-day-1-delivered",
+    "title": "Thermal mosaic · Day 1",
+    "projectId": "C2",
+    "kind": "raster",
+    "days": [
+      "day-1"
+    ],
+    "origin": "delivered",
+    "rasterGrid": {
+      "crs": "EPSG:32632",
+      "width": 1776,
+      "height": 2141,
+      "transform": [
+        0.06859213411741809,
+        0.0,
+        415971.66324301856,
+        0.0,
+        -0.06859213584361512,
+        5327695.358378485
+      ]
+    },
+    "bounds": [
+      7.8714222995947285,
+      48.09566024826737,
+      7.873086991791802,
+      48.096997313414086
+    ],
+    "defaultVisible": false,
+    "color": "#f97316",
+    "defaultOpacity": 0.6,
+    "dataUrl": "/local-data/c2/day-1/temperature.png",
+    "description": "C2's 27 April day mosaic as delivered: GNSS-only ODM processing, placed with its own georeferencing (about 1 m from the C1 RGB). Compare with the co-registered copy under A.",
+    "acquisitionLabel": "Placement as delivered",
+    "analysisUrl": "/local-data/c2/day-1/temperature.corrected.tif",
+    "analysisBands": [
+      "temperatureC"
+    ]
+  },
+  {
+    "id": "c2-orthophoto-day-2-delivered",
+    "title": "Orthophoto · Day 2",
+    "projectId": "C2",
+    "kind": "raster",
+    "days": [
+      "day-2"
+    ],
+    "origin": "delivered",
+    "rasterGrid": {
+      "crs": "EPSG:32632",
+      "width": 1841,
+      "height": 1963,
+      "transform": [
+        0.058822287798403636,
+        0.0,
+        415986.29982145224,
+        0.0,
+        -0.05882228779835675,
+        5327646.789207723
+      ]
+    },
+    "bounds": [
+      7.87162840362563,
+      48.09550762533667,
+      7.873105257991498,
+      48.09656056554245
+    ],
+    "defaultVisible": false,
+    "color": "#d4e2d8",
+    "defaultOpacity": 0.9,
+    "dataUrl": "/local-data/c2/day-2/orthophoto.png",
+    "description": "C2's 28 April day mosaic as delivered: GNSS-only ODM processing, placed with its own georeferencing (about 1 m from the C1 RGB). Compare with the co-registered copy under A.",
+    "acquisitionLabel": "Placement as delivered"
+  },
+  {
+    "id": "c2-temperature-day-2-delivered",
+    "title": "Thermal mosaic · Day 2",
+    "projectId": "C2",
+    "kind": "raster",
+    "days": [
+      "day-2"
+    ],
+    "origin": "delivered",
+    "rasterGrid": {
+      "crs": "EPSG:32632",
+      "width": 1841,
+      "height": 1963,
+      "transform": [
+        0.058822287798403636,
+        0.0,
+        415986.29982145224,
+        0.0,
+        -0.05882228779835675,
+        5327646.789207723
+      ]
+    },
+    "bounds": [
+      7.87162840362563,
+      48.09550762533667,
+      7.873105257991498,
+      48.09656056554245
+    ],
+    "defaultVisible": false,
+    "color": "#f97316",
+    "defaultOpacity": 0.6,
+    "dataUrl": "/local-data/c2/day-2/temperature.png",
+    "description": "C2's 28 April day mosaic as delivered: GNSS-only ODM processing, placed with its own georeferencing (about 1 m from the C1 RGB). Compare with the co-registered copy under A.",
+    "acquisitionLabel": "Placement as delivered",
+    "analysisUrl": "/local-data/c2/day-2/temperature.corrected.tif",
+    "analysisBands": [
+      "temperatureC"
+    ]
+  },
+  {
+    "id": "c4-trees-h20-registered",
+    "title": "Radar image · trees (20 m focus), co-registered",
+    "description": "SAR image focused 20 m above ground, where the tree crowns stand out. Re-flight over the AK C site on 22 September 2026, after the April campaign. Radar backscatter in dB, HH polarisation, 1-4 GHz, as delivered by C4. Co-registered: translated -1.41 m east, -2.10 m north onto corner reflector TS 11 of the RTK survey (about 0.2-0.4 m); pixels unchanged.",
+    "projectId": "C4",
+    "kind": "raster",
+    "days": [
+      "sep-2026"
+    ],
+    "color": "#c99442",
+    "defaultVisible": false,
+    "defaultOpacity": 0.85,
+    "dataUrl": "/local-data/c4/trees-h20.png",
+    "analysisUrl": "/local-data/c4/trees-h20.tif",
+    "analysisBands": [
+      "radar"
+    ],
+    "bounds": [
+      7.870982276027069,
+      48.095440664704306,
+      7.8735069999257,
+      48.097360451930236
+    ],
+    "rasterGrid": {
+      "crs": "EPSG:32632",
+      "width": 979,
+      "height": 1600,
+      "transform": [
+        -0.09747586072845434,
+        -0.05593893619630679,
+        416124.41132890066,
+        0.05594652406018884,
+        -0.09746264039926832,
+        5327680.503829879
+      ]
+    },
+    "displayRange": [
+      115.0,
+      140.0
+    ],
+    "acquisitionLabel": "Re-flight on 22 September 2026; co-registered to the RTK-surveyed corner reflector",
+    "origin": "fused",
+    "product": "A",
+    "attribution": "Fused products of the AK C campaign (data publication in preparation)"
+  },
+  {
+    "id": "c4-trees-h0-registered",
+    "title": "Radar image · ground (0 m focus), co-registered",
+    "description": "SAR image of the same flight focused at ground level. Re-flight over the AK C site on 22 September 2026, after the April campaign. Radar backscatter in dB, HH polarisation, 1-4 GHz, as delivered by C4. Co-registered: translated -1.41 m east, -2.10 m north onto corner reflector TS 11 of the RTK survey (about 0.2-0.4 m); pixels unchanged.",
+    "projectId": "C4",
+    "kind": "raster",
+    "days": [
+      "sep-2026"
+    ],
+    "color": "#c99442",
+    "defaultVisible": false,
+    "defaultOpacity": 0.85,
+    "dataUrl": "/local-data/c4/trees-h0.png",
+    "analysisUrl": "/local-data/c4/trees-h0.tif",
+    "analysisBands": [
+      "radar"
+    ],
+    "bounds": [
+      7.870982276027069,
+      48.095440664704306,
+      7.8735069999257,
+      48.097360451930236
+    ],
+    "rasterGrid": {
+      "crs": "EPSG:32632",
+      "width": 979,
+      "height": 1600,
+      "transform": [
+        -0.09747586072845434,
+        -0.05593893619630679,
+        416124.41132890066,
+        0.05594652406018884,
+        -0.09746264039926832,
+        5327680.503829879
+      ]
+    },
+    "displayRange": [
+      115.0,
+      140.0
+    ],
+    "acquisitionLabel": "Re-flight on 22 September 2026; co-registered to the RTK-surveyed corner reflector",
+    "origin": "fused",
+    "product": "A",
+    "attribution": "Fused products of the AK C campaign (data publication in preparation)"
+  },
+  {
+    "id": "c4-shoreline-registered",
+    "title": "Radar image · shoreline, co-registered",
+    "description": "SAR image of the lake shore. Re-flight over the AK C site on 22 September 2026, after the April campaign. Radar backscatter in dB, HH polarisation, 1-4 GHz, as delivered by C4. Co-registered: translated -1.20 m east, -1.73 m north onto corner reflector TS 11 of the RTK survey (about 0.2-0.4 m); pixels unchanged.",
+    "projectId": "C4",
+    "kind": "raster",
+    "days": [
+      "sep-2026"
+    ],
+    "color": "#c99442",
+    "defaultVisible": false,
+    "defaultOpacity": 0.85,
+    "dataUrl": "/local-data/c4/shoreline.png",
+    "analysisUrl": "/local-data/c4/shoreline.tif",
+    "analysisBands": [
+      "radar"
+    ],
+    "bounds": [
+      7.871797584907872,
+      48.095047338291884,
+      7.874111901108677,
+      48.09658653021151
+    ],
+    "rasterGrid": {
+      "crs": "EPSG:32632",
+      "width": 1148,
+      "height": 1600,
+      "transform": [
+        -0.06020420560345039,
+        0.06297977181766687,
+        416068.0396822362,
+        -0.06299058295886795,
+        -0.06019387270308971,
+        5327648.589603
+      ]
+    },
+    "displayRange": [
+      115.0,
+      140.0
+    ],
+    "acquisitionLabel": "Re-flight on 22 September 2026; co-registered to the RTK-surveyed corner reflector",
+    "origin": "fused",
+    "product": "A",
+    "attribution": "Fused products of the AK C campaign (data publication in preparation)"
+  },
+  {
+    "kind": "raster",
+    "color": "#bdd59a",
+    "defaultVisible": false,
+    "defaultOpacity": 0.9,
+    "origin": "fused",
+    "attribution": "Fused products of the AK C campaign (data publication in preparation)",
+    "id": "fused-b-dsm",
+    "title": "LiDAR surface model (DSM)",
+    "description": "Highest point per 5 cm cell of the three C3 scans of 27 and 28 April, merged after scan-to-scan registration and shifted onto the C1 RGB; the lake is set to its LiDAR-estimated level of 213.70 m. Heights in m DHHN2016, shown at 10 cm with shaded relief. The projection surface for the thermal and SIF orthomosaics.",
+    "projectId": "C3",
+    "product": "B",
+    "days": [
+      "day-1",
+      "day-2"
+    ],
+    "dateLabel": "27–28 April",
+    "dataUrl": "/local-data/fused/dsm.png",
+    "analysisUrl": "/local-data/fused/dsm.tif",
+    "analysisBands": [
+      "surface_m"
+    ],
+    "rasterGrid": {
+      "crs": "EPSG:32632",
+      "width": 2322,
+      "height": 2172,
+      "transform": [
+        0.10002153316106806,
+        0.0,
+        415943.7,
+        0.0,
+        -0.1,
+        5327733.7
+      ]
+    },
+    "bounds": [
+      7.87103925159013,
+      48.09536868697596,
+      7.874200636264851,
+      48.097353063177835
+    ],
+    "displayRange": [
+      213.59,
+      232.65
+    ]
+  },
+  {
+    "kind": "raster",
+    "color": "#bdd59a",
+    "defaultVisible": false,
+    "defaultOpacity": 0.9,
+    "origin": "fused",
+    "attribution": "Fused products of the AK C campaign (data publication in preparation)",
+    "id": "fused-b-dtm",
+    "title": "LiDAR terrain model (DTM)",
+    "description": "Ground surface from the merged C3 cloud, 25 cm, screened against the lower envelope and ground support (cells over water or without ground left empty). Heights in m DHHN2016, shaded relief.",
+    "projectId": "C3",
+    "product": "B",
+    "days": [
+      "day-1",
+      "day-2"
+    ],
+    "dateLabel": "27–28 April",
+    "dataUrl": "/local-data/fused/dtm.png",
+    "analysisUrl": "/local-data/fused/dtm.tif",
+    "analysisBands": [
+      "elevation_m"
+    ],
+    "rasterGrid": {
+      "crs": "EPSG:32632",
+      "width": 930,
+      "height": 869,
+      "transform": [
+        0.25,
+        0.0,
+        415943.5,
+        0.0,
+        -0.25,
+        5327733.75
+      ]
+    },
+    "bounds": [
+      7.8710365560815685,
+      48.09536866059049,
+      7.8742013076557225,
+      48.097353519521164
+    ],
+    "displayRange": [
+      213.44,
+      215.95
+    ]
+  },
+  {
+    "kind": "raster",
+    "color": "#bdd59a",
+    "defaultVisible": false,
+    "defaultOpacity": 0.9,
+    "origin": "fused",
+    "attribution": "Fused products of the AK C campaign (data publication in preparation)",
+    "id": "fused-b-chm",
+    "title": "Canopy height",
+    "description": "Height above the terrain model from the merged C3 cloud (3Dtrees Raster 1.0.1), mean per 10 cm cell, 0-25 m from dark to pale green. The basis of the crown outlines used for the thermal and SIF checks.",
+    "projectId": "C3",
+    "product": "B",
+    "days": [
+      "day-1",
+      "day-2"
+    ],
+    "dateLabel": "27–28 April",
+    "dataUrl": "/local-data/fused/chm.png",
+    "analysisUrl": "/local-data/fused/chm.tif",
+    "analysisBands": [
+      "canopy_height_m"
+    ],
+    "rasterGrid": {
+      "crs": "EPSG:32632",
+      "width": 2322,
+      "height": 2172,
+      "transform": [
+        0.10002153316106806,
+        0.0,
+        415943.7,
+        0.0,
+        -0.1,
+        5327733.7
+      ]
+    },
+    "bounds": [
+      7.87103925159013,
+      48.09536868697596,
+      7.874200636264851,
+      48.097353063177835
+    ],
+    "displayRange": [
+      0,
+      25
+    ]
+  },
+  {
+    "kind": "raster",
+    "color": "#f97316",
+    "defaultVisible": false,
+    "defaultOpacity": 0.85,
+    "origin": "fused",
+    "attribution": "Fused products of the AK C campaign (data publication in preparation)",
+    "id": "fused-c-thermal",
+    "title": "Thermal true orthomosaic",
+    "projectId": "C2",
+    "product": "C",
+    "days": [
+      "day-2"
+    ],
+    "description": "The C2 flight of 28 April (14:22 CEST), reprocessed: 507 raw frames bundle-adjusted against the C1 RGB and projected onto the LiDAR surface, so crowns stand where the LiDAR sees them and hidden pixels stay empty. 0.04 m median offset to the C1 RGB (delivered mosaic: 1.04 m as delivered, 0.09 m after co-registration). Nominal temperature 0.04 x DN - 273.15 deg C, not validated by C2; shown at 7.5 cm (product 5 cm).",
+    "dataUrl": "/local-data/fused/thermal-trueortho.png",
+    "analysisUrl": "/local-data/fused/thermal-trueortho.tif",
+    "analysisBands": [
+      "temperatureC"
+    ],
+    "rasterGrid": {
+      "crs": "EPSG:32632",
+      "width": 3097,
+      "height": 2896,
+      "transform": [
+        0.07499192767194059,
+        0.0,
+        415943.7,
+        0.0,
+        -0.07500000000000001,
+        5327733.7
+      ]
+    },
+    "bounds": [
+      7.87103925159013,
+      48.09536868697596,
+      7.874200636264851,
+      48.097353063177835
+    ]
+  },
+  {
+    "kind": "raster",
+    "color": "#9fd17a",
+    "defaultVisible": false,
+    "defaultOpacity": 0.9,
+    "origin": "fused",
+    "attribution": "Fused products of the AK C campaign (data publication in preparation)",
+    "id": "fused-d-sif",
+    "title": "SIF orthomosaic on the LiDAR surface",
+    "projectId": "C1",
+    "product": "D",
+    "days": [
+      "day-1"
+    ],
+    "description": "C1's 27 April SIF frames (flight 2), re-aligned with ground control from the C1 RGB and C3 terrain and orthorectified onto the LiDAR surface (Metashape, variant L4); SIF = 55.306 x (norm760 - norm757), normalised with the C3 reflectance panels. 0.07 m to the C1 RGB; crown edges 0.5 m from the LiDAR outline. Same grey stretch as C1's delivered 27 April SIF (-2.76 to 4.81); shown at 6 cm (product 2.9 cm).",
+    "dataUrl": "/local-data/fused/sif-l4.png",
+    "analysisUrl": "/local-data/fused/sif-l4.tif",
+    "analysisBands": [
+      "SIF"
+    ],
+    "previewStretch": [
+      -2.7552640261258956,
+      4.814633583389584
+    ],
+    "displayRange": [
+      -2.7552640261258956,
+      4.814633583389584
+    ],
+    "bandLabel": "SIF",
+    "rasterGrid": {
+      "crs": "EPSG:32632",
+      "width": 2239,
+      "height": 2026,
+      "transform": [
+        0.0600106829997868,
+        0.0,
+        415969.29999999993,
+        0.0,
+        -0.0599913023061028,
+        5327669.671518336
+      ]
+    },
+    "bounds": [
+      7.8713956229839805,
+      48.09565657706473,
+      7.873223775117765,
+      48.096767593348
+    ]
+  },
+  {
+    "kind": "raster",
+    "color": "#c084fc",
+    "defaultVisible": false,
+    "defaultOpacity": 1,
+    "origin": "fused",
+    "attribution": "Fused products of the AK C campaign (data publication in preparation)",
+    "id": "fused-d2-rgb",
+    "title": "RGB orthomosaic on the LiDAR surface",
+    "projectId": "C1",
+    "product": "D2",
+    "days": [
+      "day-2"
+    ],
+    "description": "638 of C1's RGB frames of 28 April, aligned with C1's calibration and 11 ground control targets and rendered onto the LiDAR surface, one most-central frame per cell. 0.7 cm at the targets; crowns within 5 cm of a photogrammetric surface, so for this flight the LiDAR adds coverage (958 m² of shore), not accuracy. Cells no frame saw stay empty.",
+    "dataUrl": "/local-data/fused/rgb-lidar.webp",
+    "rasterGrid": {
+      "crs": "EPSG:32632",
+      "width": 6827,
+      "height": 8192,
+      "transform": [
+        0.02197158341877838,
+        0.0,
+        415960.0,
+        0.0,
+        -0.02197265625,
+        5327700.0
+      ]
+    },
+    "bounds": [
+      7.87126476904468,
+      48.095402320694,
+      7.873314384003947,
+      48.097041241244675
+    ]
+  },
+  {
+    "kind": "raster",
+    "color": "#3f9cb8",
+    "defaultVisible": false,
+    "defaultOpacity": 0.9,
+    "origin": "fused",
+    "attribution": "Fused products of the AK C campaign (data publication in preparation)",
+    "id": "fused-x-bathy-shore",
+    "title": "Shore bathymetry, forest flight",
+    "description": "Lake-bed depth from the green (515 nm) LiDAR echoes of the 28 April forest flight: water surface 214.36 m DHHN2016, last green echo per pulse, refraction-corrected (n = 1.335), strict bed in 25 cm cells. The bed is detected only to about 1.2 m depth, within a few metres of the shore. None of the twelve C5 water samples (nitrate-N about 2.6 mg/L) lies on the mapped bed: they are 0.6-4.5 m from it on 27 April flight 1, 5.9-12.8 m on flight 2 and 13.6-25.1 m on 28 April, so the shallow shore zone has no nitrate sample yet.",
+    "projectId": "C3",
+    "product": "X",
+    "days": [
+      "day-2"
+    ],
+    "dataUrl": "/local-data/fused/bathy-shore.png",
+    "analysisUrl": "/local-data/fused/bathy-shore.tif",
+    "analysisBands": [
+      "depth_m"
+    ],
+    "rasterGrid": {
+      "crs": "EPSG:32632",
+      "width": 694,
+      "height": 606,
+      "transform": [
+        0.25,
+        0.0,
+        415997.5,
+        0.0,
+        -0.25,
+        5327683.5
+      ]
+    },
+    "bounds": [
+      7.871771575233658,
+      48.0955152093971,
+      7.874131124305602,
+      48.096900848064486
+    ],
+    "displayRange": [
+      0,
+      1.5
+    ],
+    "bandLabel": "depth (m)"
+  },
+  {
+    "kind": "raster",
+    "color": "#3f9cb8",
+    "defaultVisible": false,
+    "defaultOpacity": 0.9,
+    "origin": "fused",
+    "attribution": "Fused products of the AK C campaign (data publication in preparation)",
+    "id": "fused-x-bathy-strip",
+    "title": "Shore bathymetry, lake strip",
+    "description": "Lake-bed depth from C3's dedicated lake strip of 28 April (07:53-08:00 UTC) along the south-west shore: median of the last green echoes per 1 m cell below the 214.36 m water surface, refraction-corrected with one factor (0.761). First look: where it overlaps the forest-flight bed it lies about 0.3 m higher; depth median 0.9 m, 95 % within 1.4 m. None of the twelve C5 water samples (nitrate-N about 2.6 mg/L) lies on the mapped bed: they are 0.6-4.5 m from it on 27 April flight 1, 5.9-12.8 m on flight 2 and 13.6-25.1 m on 28 April, so the shallow shore zone has no nitrate sample yet.",
+    "projectId": "C3",
+    "product": "X",
+    "days": [
+      "day-2"
+    ],
+    "dataUrl": "/local-data/fused/bathy-strip.png",
+    "analysisUrl": "/local-data/fused/bathy-strip.tif",
+    "analysisBands": [
+      "depth_m"
+    ],
+    "rasterGrid": {
+      "crs": "EPSG:32632",
+      "width": 141,
+      "height": 131,
+      "transform": [
+        1.0,
+        0.0,
+        416063.0,
+        0.0,
+        -1.0,
+        5327598.0
+      ]
+    },
+    "bounds": [
+      7.872667937098318,
+      48.09493914769031,
+      7.87458700460705,
+      48.09613609133866
+    ],
+    "displayRange": [
+      0,
+      1.5
+    ],
+    "bandLabel": "depth (m)"
+  }
+]

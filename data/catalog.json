@@ -9,15 +9,15 @@
     ],
     "days": {
       "day-1": {
-        "label": "Day 1",
+        "label": "27.4",
         "date": "27 April 2026"
       },
       "day-2": {
-        "label": "Day 2",
+        "label": "28.4",
         "date": "28 April 2026"
       },
       "sep-2026": {
-        "label": "22 Sep 2026",
+        "label": "22.9",
         "date": "22 September 2026 (C4 radar)"
       }
     }

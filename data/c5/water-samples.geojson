@@ -36,21 +36,10 @@
           "threshold": 0.02,
           "raw": "<0,020 (+)"
         },
-        "ammoniumMgL": {
-          "value": null,
-          "qualifier": "below_detection_limit",
-          "threshold": 0.008,
-          "raw": "<0,008 (NWG)"
-        },
         "nitrateNmgL": {
           "value": 2.61,
           "qualifier": null,
           "raw": 2.61
-        },
-        "nitrateMgL": {
-          "value": 12.0,
-          "qualifier": null,
-          "raw": 12
         },
         "orthophosphatePmgL": {
           "value": null,
@@ -96,21 +85,10 @@
           "threshold": 0.02,
           "raw": "<0,020 (+)"
         },
-        "ammoniumMgL": {
-          "value": null,
-          "qualifier": "below_detection_limit",
-          "threshold": 0.008,
-          "raw": "<0,008 (NWG)"
-        },
         "nitrateNmgL": {
           "value": 2.54,
           "qualifier": null,
           "raw": 2.54
-        },
-        "nitrateMgL": {
-          "value": 11.0,
-          "qualifier": null,
-          "raw": 11
         },
         "orthophosphatePmgL": {
           "value": null,
@@ -156,21 +134,10 @@
           "threshold": 0.02,
           "raw": "<0,020 (+)"
         },
-        "ammoniumMgL": {
-          "value": null,
-          "qualifier": "below_detection_limit",
-          "threshold": 0.008,
-          "raw": "<0,008 (NWG)"
-        },
         "nitrateNmgL": {
           "value": 2.57,
           "qualifier": null,
           "raw": 2.57
-        },
-        "nitrateMgL": {
-          "value": 11.0,
-          "qualifier": null,
-          "raw": 11
         },
         "orthophosphatePmgL": {
           "value": null,
@@ -215,20 +182,10 @@
           "qualifier": null,
           "raw": 0.032
         },
-        "ammoniumMgL": {
-          "value": 0.041,
-          "qualifier": null,
-          "raw": 0.041
-        },
         "nitrateNmgL": {
           "value": 2.63,
           "qualifier": null,
           "raw": 2.63
-        },
-        "nitrateMgL": {
-          "value": 12.0,
-          "qualifier": null,
-          "raw": 12
         },
         "orthophosphatePmgL": {
           "value": null,
@@ -274,21 +231,10 @@
           "threshold": 0.02,
           "raw": "<0,020 (+)"
         },
-        "ammoniumMgL": {
-          "value": null,
-          "qualifier": "below_detection_limit",
-          "threshold": 0.008,
-          "raw": "<0,008 (NWG)"
-        },
         "nitrateNmgL": {
           "value": 2.56,
           "qualifier": null,
           "raw": 2.56
-        },
-        "nitrateMgL": {
-          "value": 11.0,
-          "qualifier": null,
-          "raw": 11
         },
         "orthophosphatePmgL": {
           "value": null,
@@ -334,21 +280,10 @@
           "threshold": 0.02,
           "raw": "<0,020 (+)"
         },
-        "ammoniumMgL": {
-          "value": null,
-          "qualifier": "below_detection_limit",
-          "threshold": 0.008,
-          "raw": "<0,008 (NWG)"
-        },
         "nitrateNmgL": {
           "value": 2.71,
           "qualifier": null,
           "raw": 2.71
-        },
-        "nitrateMgL": {
-          "value": 12.0,
-          "qualifier": null,
-          "raw": 12
         },
         "orthophosphatePmgL": {
           "value": null,
@@ -394,21 +329,10 @@
           "threshold": 0.02,
           "raw": "<0,020 (+)"
         },
-        "ammoniumMgL": {
-          "value": null,
-          "qualifier": "below_detection_limit",
-          "threshold": 0.008,
-          "raw": "<0,008 (NWG)"
-        },
         "nitrateNmgL": {
           "value": 2.46,
           "qualifier": null,
           "raw": 2.46
-        },
-        "nitrateMgL": {
-          "value": 11.0,
-          "qualifier": null,
-          "raw": 11
         },
         "orthophosphatePmgL": {
           "value": null,
@@ -454,21 +378,10 @@
           "threshold": 0.02,
           "raw": "<0,020 (+)"
         },
-        "ammoniumMgL": {
-          "value": null,
-          "qualifier": "below_detection_limit",
-          "threshold": 0.008,
-          "raw": "<0,008 (NWG)"
-        },
         "nitrateNmgL": {
           "value": 2.51,
           "qualifier": null,
           "raw": 2.51
-        },
-        "nitrateMgL": {
-          "value": 11.0,
-          "qualifier": null,
-          "raw": 11
         },
         "orthophosphatePmgL": {
           "value": null,
@@ -513,20 +426,10 @@
           "qualifier": null,
           "raw": 0.022
         },
-        "ammoniumMgL": {
-          "value": 0.028,
-          "qualifier": null,
-          "raw": 0.028
-        },
         "nitrateNmgL": {
           "value": 2.62,
           "qualifier": null,
           "raw": 2.62
-        },
-        "nitrateMgL": {
-          "value": 12.0,
-          "qualifier": null,
-          "raw": 12
         },
         "orthophosphatePmgL": {
           "value": null,
@@ -572,21 +475,10 @@
           "threshold": 0.02,
           "raw": "<0,020 (+)"
         },
-        "ammoniumMgL": {
-          "value": null,
-          "qualifier": "below_detection_limit",
-          "threshold": 0.008,
-          "raw": "<0,008 (NWG)"
-        },
         "nitrateNmgL": {
           "value": 2.54,
           "qualifier": null,
           "raw": 2.54
-        },
-        "nitrateMgL": {
-          "value": 11.0,
-          "qualifier": null,
-          "raw": 11
         },
         "orthophosphatePmgL": {
           "value": null,
@@ -632,21 +524,10 @@
           "threshold": 0.02,
           "raw": "<0,020 (+)"
         },
-        "ammoniumMgL": {
-          "value": null,
-          "qualifier": "below_detection_limit",
-          "threshold": 0.008,
-          "raw": "<0,008 (NWG)"
-        },
         "nitrateNmgL": {
           "value": 2.59,
           "qualifier": null,
           "raw": 2.59
-        },
-        "nitrateMgL": {
-          "value": 11.0,
-          "qualifier": null,
-          "raw": 11
         },
         "orthophosphatePmgL": {
           "value": null,
@@ -692,21 +573,10 @@
           "threshold": 0.02,
           "raw": "<0,020 (+)"
         },
-        "ammoniumMgL": {
-          "value": null,
-          "qualifier": "below_detection_limit",
-          "threshold": 0.008,
-          "raw": "<0,008 (NWG)"
-        },
         "nitrateNmgL": {
           "value": 2.45,
           "qualifier": null,
           "raw": 2.45
-        },
-        "nitrateMgL": {
-          "value": 11.0,
-          "qualifier": null,
-          "raw": 11
         },
         "orthophosphatePmgL": {
           "value": null,
