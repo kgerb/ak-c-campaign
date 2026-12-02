@@ -2,7 +2,7 @@
   {
     "id": "c1-rgb-day-2",
     "title": "C1 RGB orthomosaic \u00b7 Day 2",
-    "description": "High-resolution RGB orthomosaic (8192 px, about 2 cm); supplied EPSG:32632 placement, no fitted correction. Pixel inspection reports display colors.",
+    "description": "RGB orthomosaic of 28 April, 0.68 cm ground sampling distance, the common map reference for all layers; web copy 8192 px wide, about 2 cm; supplied EPSG:32632 placement, no fitted correction. Pixel inspection reports display colors.",
     "projectId": "C1",
     "kind": "raster",
     "days": [
@@ -35,8 +35,8 @@
   },
   {
     "id": "c1-sif-band-1-day-2",
-    "title": "C1 757 nm reflectance \u00b7 Day 2 \u00b7 preview",
-    "description": "Reflectance at 757 nm, 28 April 2026. Nearest-neighbour display preview, 1st\u201399th percentile stretch [0.0023755, 0.69579]. Pixels outside the mosaic are transparent (C1 alpha band); zero and negative values inside it are shown unmasked, their validity is not yet verified. Clicks report the product value of the nearest-neighbour preview pixel.",
+    "title": "C1 757.9 nm reflectance \u00b7 Day 2 \u00b7 preview",
+    "description": "Reflectance at 757.9 nm, 28 April 2026. Nearest-neighbor display preview, 1st\u201399th percentile stretch [0.0023755, 0.69579]. Pixels outside the mosaic are transparent (C1 alpha band); zero and negative values inside it are shown unmasked, their validity is not yet verified. Clicks report the product value of the nearest-neighbor preview pixel.",
     "projectId": "C1",
     "kind": "raster",
     "days": [
@@ -82,8 +82,8 @@
   },
   {
     "id": "c1-sif-band-2-day-2",
-    "title": "C1 760 nm reflectance \u00b7 Day 2 \u00b7 preview",
-    "description": "Reflectance at 760 nm, 28 April 2026. Nearest-neighbour display preview, 1st\u201399th percentile stretch [0.006048, 0.76584]. Pixels outside the mosaic are transparent (C1 alpha band); zero and negative values inside it are shown unmasked, their validity is not yet verified. Clicks report the product value of the nearest-neighbour preview pixel.",
+    "title": "C1 760.7 nm reflectance \u00b7 Day 2 \u00b7 preview",
+    "description": "Reflectance at 760.7 nm, 28 April 2026. Nearest-neighbor display preview, 1st\u201399th percentile stretch [0.006048, 0.76584]. Pixels outside the mosaic are transparent (C1 alpha band); zero and negative values inside it are shown unmasked, their validity is not yet verified. Clicks report the product value of the nearest-neighbor preview pixel.",
     "projectId": "C1",
     "kind": "raster",
     "days": [
@@ -130,7 +130,7 @@
   {
     "id": "c1-sif-band-3-day-2",
     "title": "C1 SIF \u00b7 Day 2 \u00b7 preview",
-    "description": "Solar-induced fluorescence in mW m\u207b\u00b2 sr\u207b\u00b9 nm\u207b\u00b9, 28 April 2026. Nearest-neighbour display preview, 1st\u201399th percentile stretch [-4.1832, 7.3564]. Pixels outside the mosaic are transparent (C1 alpha band); zero and negative values inside it are shown unmasked, their validity is not yet verified. Clicks report the product value of the nearest-neighbour preview pixel.",
+    "description": "Solar-induced fluorescence in mW m\u207b\u00b2 sr\u207b\u00b9 nm\u207b\u00b9, 28 April 2026. Nearest-neighbor display preview, 1st\u201399th percentile stretch [-4.1832, 7.3564]. Pixels outside the mosaic are transparent (C1 alpha band); zero and negative values inside it are shown unmasked, their validity is not yet verified. Clicks report the product value of the nearest-neighbor preview pixel.",
     "projectId": "C1",
     "kind": "raster",
     "days": [
@@ -176,8 +176,8 @@
   },
   {
     "id": "c1-sif-band-1-day-1",
-    "title": "C1 757 nm reflectance \u00b7 Day 1 \u00b7 preview",
-    "description": "Reflectance at 757 nm, 27 April 2026. Nearest-neighbour display preview, 1st\u201399th percentile stretch [0.0059689, 0.64294]. Pixels outside the mosaic are transparent (C1 alpha band); zero and negative values inside it are shown unmasked, their validity is not yet verified. Clicks report the product value of the nearest-neighbour preview pixel.",
+    "title": "C1 757.9 nm reflectance \u00b7 Day 1 \u00b7 preview",
+    "description": "Reflectance at 757.9 nm, 27 April 2026. Nearest-neighbor display preview, 1st\u201399th percentile stretch [0.0059689, 0.64294]. Pixels outside the mosaic are transparent (C1 alpha band); zero and negative values inside it are shown unmasked, their validity is not yet verified. Clicks report the product value of the nearest-neighbor preview pixel.",
     "projectId": "C1",
     "kind": "raster",
     "days": [
@@ -223,8 +223,8 @@
   },
   {
     "id": "c1-sif-band-2-day-1",
-    "title": "C1 760 nm reflectance \u00b7 Day 1 \u00b7 preview",
-    "description": "Reflectance at 760 nm, 27 April 2026. Nearest-neighbour display preview, 1st\u201399th percentile stretch [0.012061, 0.66838]. Pixels outside the mosaic are transparent (C1 alpha band); zero and negative values inside it are shown unmasked, their validity is not yet verified. Clicks report the product value of the nearest-neighbour preview pixel.",
+    "title": "C1 760.7 nm reflectance \u00b7 Day 1 \u00b7 preview",
+    "description": "Reflectance at 760.7 nm, 27 April 2026. Nearest-neighbor display preview, 1st\u201399th percentile stretch [0.012061, 0.66838]. Pixels outside the mosaic are transparent (C1 alpha band); zero and negative values inside it are shown unmasked, their validity is not yet verified. Clicks report the product value of the nearest-neighbor preview pixel.",
     "projectId": "C1",
     "kind": "raster",
     "days": [
@@ -271,7 +271,7 @@
   {
     "id": "c1-sif-band-3-day-1",
     "title": "C1 SIF \u00b7 Day 1 \u00b7 preview",
-    "description": "Solar-induced fluorescence in mW m\u207b\u00b2 sr\u207b\u00b9 nm\u207b\u00b9, 27 April 2026. Nearest-neighbour display preview, 1st\u201399th percentile stretch [-2.7553, 4.8146]. Pixels outside the mosaic are transparent (C1 alpha band); zero and negative values inside it are shown unmasked, their validity is not yet verified. Clicks report the product value of the nearest-neighbour preview pixel.",
+    "description": "Solar-induced fluorescence in mW m\u207b\u00b2 sr\u207b\u00b9 nm\u207b\u00b9, 27 April 2026. Nearest-neighbor display preview, 1st\u201399th percentile stretch [-2.7553, 4.8146]. Pixels outside the mosaic are transparent (C1 alpha band); zero and negative values inside it are shown unmasked, their validity is not yet verified. Clicks report the product value of the nearest-neighbor preview pixel.",
     "projectId": "C1",
     "kind": "raster",
     "days": [

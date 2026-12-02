@@ -26,7 +26,7 @@
     {
       "id": "c5-water-samples",
       "title": "Water-quality samples",
-      "description": "Temperature, pH, conductivity, ammonium, nitrate, and phosphate.",
+      "description": "12 samples of 100 mL from 30 cm depth: ammonium-N, nitrate-N and orthophosphate-P (laboratory); pH, conductivity and temperature (on site, after sampling). Positions from the sampling drone's DGPS (about 0.2 m).",
       "projectId": "C5",
       "kind": "points",
       "days": [
@@ -181,7 +181,7 @@
     {
       "id": "c3-flight-day-2",
       "title": "LiDAR flight, segmented \u00b7 Day 2",
-      "description": "C3 AKC_260428 flight of 28 April (89.7 million points; ETRS89 / UTM 32N), segmented into trees with ForestMamba. Colour options: one colour per tree (grey = no tree), height, chlorophyll from the preliminary LeafH2O broadleaf model (69 + 78.2 \u00d7 calibrated 1064/532 nm ratio, mg/m\u00b2, held-out error 77 mg/m\u00b2 at the LeafH2O site) or the calibrated ratio itself. Calibration: C3's reflectance delivery, the same-day reference panels on the meadow and the current LeafH2O curves (ADR 0020).",
+      "description": "C3 AKC_260428 flight of 28 April (89.7 million points; ETRS89 / UTM 32N), segmented into trees with ForestMamba. Color options: one color per tree (gray = no tree), height, chlorophyll from a preliminary broadleaf model of an ongoing ECOSENSE study (version 26 Oct 2026: 68.67 + 78.22 \u00d7 calibrated 1064/532 nm ratio, mg/m\u00b2; leave-one-location-out RMSE about 77 mg/m\u00b2, not validated for this site) or the calibrated ratio itself. Calibration: C3's reflectance delivery, the same-day reference panels on the meadow and the current panel curves.",
       "projectId": "C3",
       "kind": "point-cloud",
       "days": [
@@ -358,7 +358,7 @@
     {
       "id": "c3-wiese-day-2",
       "title": "Meadow scan, segmented \u00b7 Day 2",
-      "description": "C3 meadow (Wiese) scan of 28 April (36.7 million points), aligned to the campaign footprint and segmented into trees with ForestMamba; one colour per tree, grey = no tree. The reflectance panels are cut out.",
+      "description": "C3 meadow (Wiese) scan of 28 April (36.7 million points), aligned to the campaign footprint and segmented into trees with ForestMamba; one color per tree, gray = no tree. The reflectance panels are cut out.",
       "projectId": "C3",
       "kind": "point-cloud",
       "days": [
@@ -437,7 +437,7 @@
     {
       "id": "c3-wiese-reflectance-day-2",
       "title": "Meadow reflectance, calibrated \u00b7 Day 2",
-      "description": "C3 meadow scan (C3's reflectance delivery of 22 October), reflectance calibrated with the five reference panels on the meadow (current LeafH2O calibration, ADR 0020: C3's distance and encoder correction, shared panel curves, this scan's panel terms). The panels are cut out. Colour: 1st\u201399th percentile display stretch; click reports the value in %.",
+      "description": "C3 meadow scan (C3's reflectance delivery of 22 October), reflectance calibrated with the five reference panels on the meadow (C3's distance and encoder correction, shared panel curves, this scan's panel terms). The panels are cut out. Color: 1st\u201399th percentile display stretch; click reports the value in %.",
       "projectId": "C3",
       "kind": "point-cloud",
       "days": [

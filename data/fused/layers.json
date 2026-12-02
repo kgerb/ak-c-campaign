@@ -150,7 +150,7 @@
   {
     "id": "c4-trees-h20-registered",
     "title": "Radar image · trees (20 m focus), co-registered",
-    "description": "SAR image focused 20 m above ground, where the tree crowns stand out. Re-flight over the AK C site on 22 September 2026, after the April campaign. Radar backscatter in dB, HH polarisation, 1-4 GHz, as delivered by C4. Co-registered: translated -1.41 m east, -2.10 m north onto corner reflector TS 11 of the RTK survey (about 0.2-0.4 m); pixels unchanged.",
+    "description": "SAR image focused 20 m above ground, where the tree crowns stand out. Re-flight over the AK C site on 22 September 2026, after the April campaign. Radar backscatter in dB, HH polarization, 1-4 GHz, as delivered by C4. Co-registered: translated -1.41 m east, -2.10 m north onto metal corner reflector TS 11, surveyed with RTK (0.016 m); registration uncertainty about 0.2-0.4 m; pixels unchanged.",
     "projectId": "C4",
     "kind": "raster",
     "days": [
@@ -190,12 +190,12 @@
     "acquisitionLabel": "Re-flight on 22 September 2026; co-registered to the RTK-surveyed corner reflector",
     "origin": "fused",
     "product": "A",
-    "attribution": "Fused products of the AK C campaign (data publication in preparation)"
+    "attribution": "Co-registered and integrated products of the AK C campaign (FreiDATA, doi:10.60493/rnvk4-s4z43, available on publication)"
   },
   {
     "id": "c4-trees-h0-registered",
     "title": "Radar image · ground (0 m focus), co-registered",
-    "description": "SAR image of the same flight focused at ground level. Re-flight over the AK C site on 22 September 2026, after the April campaign. Radar backscatter in dB, HH polarisation, 1-4 GHz, as delivered by C4. Co-registered: translated -1.41 m east, -2.10 m north onto corner reflector TS 11 of the RTK survey (about 0.2-0.4 m); pixels unchanged.",
+    "description": "SAR image of the same flight focused at ground level. Re-flight over the AK C site on 22 September 2026, after the April campaign. Radar backscatter in dB, HH polarization, 1-4 GHz, as delivered by C4. Co-registered: translated -1.41 m east, -2.10 m north onto metal corner reflector TS 11, surveyed with RTK (0.016 m); registration uncertainty about 0.2-0.4 m; pixels unchanged.",
     "projectId": "C4",
     "kind": "raster",
     "days": [
@@ -235,12 +235,12 @@
     "acquisitionLabel": "Re-flight on 22 September 2026; co-registered to the RTK-surveyed corner reflector",
     "origin": "fused",
     "product": "A",
-    "attribution": "Fused products of the AK C campaign (data publication in preparation)"
+    "attribution": "Co-registered and integrated products of the AK C campaign (FreiDATA, doi:10.60493/rnvk4-s4z43, available on publication)"
   },
   {
     "id": "c4-shoreline-registered",
     "title": "Radar image · shoreline, co-registered",
-    "description": "SAR image of the lake shore. Re-flight over the AK C site on 22 September 2026, after the April campaign. Radar backscatter in dB, HH polarisation, 1-4 GHz, as delivered by C4. Co-registered: translated -1.20 m east, -1.73 m north onto corner reflector TS 11 of the RTK survey (about 0.2-0.4 m); pixels unchanged.",
+    "description": "SAR image of the lake shore. Re-flight over the AK C site on 22 September 2026, after the April campaign. Radar backscatter in dB, HH polarization, 1-4 GHz, as delivered by C4. Co-registered: translated -1.20 m east, -1.73 m north onto metal corner reflector TS 11, surveyed with RTK (0.016 m); registration uncertainty about 0.2-0.4 m; pixels unchanged.",
     "projectId": "C4",
     "kind": "raster",
     "days": [
@@ -280,7 +280,7 @@
     "acquisitionLabel": "Re-flight on 22 September 2026; co-registered to the RTK-surveyed corner reflector",
     "origin": "fused",
     "product": "A",
-    "attribution": "Fused products of the AK C campaign (data publication in preparation)"
+    "attribution": "Co-registered and integrated products of the AK C campaign (FreiDATA, doi:10.60493/rnvk4-s4z43, available on publication)"
   },
   {
     "kind": "raster",
@@ -288,7 +288,7 @@
     "defaultVisible": false,
     "defaultOpacity": 0.9,
     "origin": "fused",
-    "attribution": "Fused products of the AK C campaign (data publication in preparation)",
+    "attribution": "Co-registered and integrated products of the AK C campaign (FreiDATA, doi:10.60493/rnvk4-s4z43, available on publication)",
     "id": "fused-b-dsm",
     "title": "LiDAR surface model (DSM)",
     "description": "Highest point per 5 cm cell of the three C3 scans of 27 and 28 April, merged after scan-to-scan registration and shifted onto the C1 RGB; the lake is set to its LiDAR-estimated level of 213.70 m. Heights in m DHHN2016, shown at 10 cm with shaded relief. The projection surface for the thermal and SIF orthomosaics.",
@@ -334,7 +334,7 @@
     "defaultVisible": false,
     "defaultOpacity": 0.9,
     "origin": "fused",
-    "attribution": "Fused products of the AK C campaign (data publication in preparation)",
+    "attribution": "Co-registered and integrated products of the AK C campaign (FreiDATA, doi:10.60493/rnvk4-s4z43, available on publication)",
     "id": "fused-b-dtm",
     "title": "LiDAR terrain model (DTM)",
     "description": "Ground surface from the merged C3 cloud, 25 cm, screened against the lower envelope and ground support (cells over water or without ground left empty). Heights in m DHHN2016, shaded relief.",
@@ -380,7 +380,7 @@
     "defaultVisible": false,
     "defaultOpacity": 0.9,
     "origin": "fused",
-    "attribution": "Fused products of the AK C campaign (data publication in preparation)",
+    "attribution": "Co-registered and integrated products of the AK C campaign (FreiDATA, doi:10.60493/rnvk4-s4z43, available on publication)",
     "id": "fused-b-chm",
     "title": "Canopy height",
     "description": "Height above the terrain model from the merged C3 cloud (3Dtrees Raster 1.0.1), mean per 10 cm cell, 0-25 m from dark to pale green. The basis of the crown outlines used for the thermal and SIF checks.",
@@ -426,15 +426,15 @@
     "defaultVisible": false,
     "defaultOpacity": 0.85,
     "origin": "fused",
-    "attribution": "Fused products of the AK C campaign (data publication in preparation)",
+    "attribution": "Co-registered and integrated products of the AK C campaign (FreiDATA, doi:10.60493/rnvk4-s4z43, available on publication)",
     "id": "fused-c-thermal",
-    "title": "Thermal true orthomosaic",
+    "title": "LiDAR-orthorectified thermal mosaic",
     "projectId": "C2",
     "product": "C",
     "days": [
       "day-2"
     ],
-    "description": "The C2 flight of 28 April (14:22 CEST), reprocessed: 507 raw frames bundle-adjusted against the C1 RGB and projected onto the LiDAR surface, so crowns stand where the LiDAR sees them and hidden pixels stay empty. 0.04 m median offset to the C1 RGB (delivered mosaic: 1.04 m as delivered, 0.09 m after co-registration). Nominal temperature 0.04 x DN - 273.15 deg C, not validated by C2; shown at 7.5 cm (product 5 cm).",
+    "description": "The C2 flight of 28 April (14:22 CEST), reprocessed: 507 raw frames bundle-adjusted against the C1 RGB and projected onto the LiDAR surface, so crowns stand where the LiDAR sees them and hidden pixels stay empty. Crowns moved from 0.92 m to about 0.01 m (median) from their LiDAR position; 90th-percentile offset to the RGB orthomosaic 0.24 → 0.12 m. Nominal temperature 0.04 x DN - 273.15 deg C, not validated by C2; shown at 7.5 cm (product 5 cm).",
     "dataUrl": "/local-data/fused/thermal-trueortho.png",
     "analysisUrl": "/local-data/fused/thermal-trueortho.tif",
     "analysisBands": [
@@ -466,7 +466,7 @@
     "defaultVisible": false,
     "defaultOpacity": 0.9,
     "origin": "fused",
-    "attribution": "Fused products of the AK C campaign (data publication in preparation)",
+    "attribution": "Co-registered and integrated products of the AK C campaign (FreiDATA, doi:10.60493/rnvk4-s4z43, available on publication)",
     "id": "fused-d-sif",
     "title": "SIF orthomosaic on the LiDAR surface",
     "projectId": "C1",
@@ -474,7 +474,7 @@
     "days": [
       "day-1"
     ],
-    "description": "C1's 27 April SIF frames (flight 2), re-aligned with ground control from the C1 RGB and C3 terrain and orthorectified onto the LiDAR surface (Metashape, variant L4); SIF = 55.306 x (norm760 - norm757), normalised with the C3 reflectance panels. 0.07 m to the C1 RGB; crown edges 0.5 m from the LiDAR outline. Same grey stretch as C1's delivered 27 April SIF (-2.76 to 4.81); shown at 6 cm (product 2.9 cm).",
+    "description": "C1's 27 April SIF frames (flight 2), re-aligned with ground control from the C1 RGB and C3 terrain and orthorectified onto the LiDAR surface (Metashape, variant L4); SIF = 55.306 x (norm760 - norm757), normalized with the C3 reflectance panels; relative units, not yet validated. 0.07 m to the C1 RGB; crown edges 0.5 m from the LiDAR outline. Same gray stretch as C1's delivered 27 April SIF (-2.76 to 4.81); shown at 6 cm (product 2.9 cm).",
     "dataUrl": "/local-data/fused/sif-l4.png",
     "analysisUrl": "/local-data/fused/sif-l4.tif",
     "analysisBands": [
@@ -515,7 +515,7 @@
     "defaultVisible": false,
     "defaultOpacity": 1,
     "origin": "fused",
-    "attribution": "Fused products of the AK C campaign (data publication in preparation)",
+    "attribution": "Co-registered and integrated products of the AK C campaign (FreiDATA, doi:10.60493/rnvk4-s4z43, available on publication)",
     "id": "fused-d2-rgb",
     "title": "RGB orthomosaic on the LiDAR surface",
     "projectId": "C1",
@@ -551,10 +551,10 @@
     "defaultVisible": false,
     "defaultOpacity": 0.9,
     "origin": "fused",
-    "attribution": "Fused products of the AK C campaign (data publication in preparation)",
+    "attribution": "Co-registered and integrated products of the AK C campaign (FreiDATA, doi:10.60493/rnvk4-s4z43, available on publication)",
     "id": "fused-x-bathy-shore",
     "title": "Shore bathymetry, forest flight",
-    "description": "Lake-bed depth from the green (515 nm) LiDAR echoes of the 28 April forest flight: water surface 214.36 m DHHN2016, last green echo per pulse, refraction-corrected (n = 1.335), strict bed in 25 cm cells. The bed is detected only to about 1.2 m depth, within a few metres of the shore. None of the twelve C5 water samples (nitrate-N about 2.6 mg/L) lies on the mapped bed: they are 0.6-4.5 m from it on 27 April flight 1, 5.9-12.8 m on flight 2 and 13.6-25.1 m on 28 April, so the shallow shore zone has no nitrate sample yet.",
+    "description": "Lake-bed depth from the green (515 nm) LiDAR echoes of the 28 April forest flight: water surface 214.36 m DHHN2016, last green echo per pulse, refraction-corrected (n = 1.335), strict bed in 25 cm cells. The bed is detected only to about 1.2 m depth, within a few meters of the shore. None of the twelve C5 water samples (nitrate-N about 2.6 mg/L) lies on the mapped bed: they are 0.6-4.5 m from it on 27 April flight 1, 5.9-12.8 m on flight 2 and 13.6-25.1 m on 28 April, so the shallow shore zone has no nitrate sample yet.",
     "projectId": "C3",
     "product": "X",
     "days": [
@@ -596,7 +596,7 @@
     "defaultVisible": false,
     "defaultOpacity": 0.9,
     "origin": "fused",
-    "attribution": "Fused products of the AK C campaign (data publication in preparation)",
+    "attribution": "Co-registered and integrated products of the AK C campaign (FreiDATA, doi:10.60493/rnvk4-s4z43, available on publication)",
     "id": "fused-x-bathy-strip",
     "title": "Shore bathymetry, lake strip",
     "description": "Lake-bed depth from C3's dedicated lake strip of 28 April (07:53-08:00 UTC) along the south-west shore: median of the last green echoes per 1 m cell below the 214.36 m water surface, refraction-corrected with one factor (0.761). First look: where it overlaps the forest-flight bed it lies about 0.3 m higher; depth median 0.9 m, 95 % within 1.4 m. None of the twelve C5 water samples (nitrate-N about 2.6 mg/L) lies on the mapped bed: they are 0.6-4.5 m from it on 27 April flight 1, 5.9-12.8 m on flight 2 and 13.6-25.1 m on 28 April, so the shallow shore zone has no nitrate sample yet.",
